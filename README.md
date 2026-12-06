@@ -17,7 +17,7 @@ AutoStudio is a video production tool by [JW Studio](https://www.jwstudio.app/).
 
 ## Built with Grok
 
-Grok is the main tool behind AutoStudio, not an add-on.
+Grok is the model we use most, not the only one. Claude is used for longer design and review. Gemini and others are used when we want a second draft. A person confirms the result.
 
 - **Design**: screen flow and component structure were worked out in conversation with Grok before any code was written.
 - **Code generation**: the script, structure, edit, and caption modules were generated with Grok and then reviewed by hand.
